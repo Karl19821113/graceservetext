@@ -3,8 +3,12 @@
 
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>恩寵服務小幫手——給大家的說明</title>
   <style>
+    html {
+      font-size: 18px;
+    }
     * {
       box-sizing: border-box;
       margin: 0;
@@ -567,6 +571,47 @@
 
     .doc-footer b {
       color: #ffe5c0;
+    }
+
+    /* ====== 手機版 (9:16) 響應式設定 ====== */
+    @media (max-width: 600px) {
+      html {
+        font-size: 22px; /* 放大基礎字體，讓以 rem 為單位的文字自動放大適中 */
+      }
+      body {
+        padding: 0;
+        background: #fffdf9;
+      }
+      .doc {
+        border-radius: 0;
+        border: none;
+        box-shadow: none;
+        max-width: 100%;
+        min-height: 100vh;
+      }
+      .doc-header {
+        padding: 40px 20px 30px;
+      }
+      .preface, .section, .conclusion {
+        padding: 24px 20px;
+      }
+      /* 將左右並排的區塊改為上下排列，方便手機直式閱讀 */
+      .before-after, .hc-compare, .analogy {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .ana-old {
+        border-right: none;
+        border-bottom: 1px dashed #ddd;
+      }
+      .doc-footer {
+        padding: 30px 20px 40px;
+      }
+      .simple-table {
+        display: block;
+        overflow-x: auto; /* 若表格太寬則允許橫向滾動 */
+        white-space: nowrap;
+      }
     }
   </style>
 </head>
