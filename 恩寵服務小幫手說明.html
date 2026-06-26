@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>恩寵服務小幫手——給大家的說明</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, '微軟正黑體', 'PingFang TC', sans-serif;
+      background: #faf6f0;
+      color: #2a1f14;
+      padding: 20px;
+    }
+
+    .doc {
+      max-width: 660px;
+      margin: 0 auto;
+      background: #fffdf9;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 3px 20px rgba(0, 0, 0, 0.1);
+      border: 1px solid #e8ddd0;
+    }
+
+    .doc-header {
+      background: linear-gradient(135deg, #7b4f2e 0%, #a0683a 100%);
+      padding: 22px 26px 18px;
+      text-align: center;
+      color: white;
+    }
+
+    .church-name {
+      font-size: 0.72rem;
+      letter-spacing: 2px;
+      opacity: 0.8;
+      margin-bottom: 5px;
+    }
+
+    .doc-header h1 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      line-height: 1.5;
+      margin-bottom: 4px;
+    }
+
+    .doc-header .sub {
+      font-size: 0.72rem;
+      opacity: 0.75;
+    }
+
+    .preface {
+      padding: 18px 26px 16px;
+      border-bottom: 1px dashed #e0d0bc;
+      background: #fffbf5;
+    }
+
+    .preface-label {
+      font-size: 0.63rem;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      color: #a0692a;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .preface-greeting {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #5c3d1a;
+      margin-bottom: 10px;
+    }
+
+    .preface p {
+      font-size: 0.82rem;
+      line-height: 2;
+      color: #3d2910;
+      margin-bottom: 10px;
+    }
+
+    .preface p:last-child {
+      margin-bottom: 0;
+    }
+
+    .voluntary-box {
+      background: #f0f7ff;
+      border: 1.5px solid #90caf9;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 10px 0;
+      font-size: 0.8rem;
+      line-height: 1.85;
+      color: #1a3a5c;
+    }
+
+    .voluntary-box .vb-title {
+      font-weight: 800;
+      color: #0d47a1;
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.83rem;
+    }
+
+    .example-box {
+      background: white;
+      border: 1px solid #e8d5b0;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 10px 0;
+      font-size: 0.78rem;
+      line-height: 1.8;
+      color: #3d2c1a;
+    }
+
+    .example-box .ex-label {
+      font-size: 0.65rem;
+      font-weight: 700;
+      color: #c8923a;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    .before-after {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .ba-box {
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.73rem;
+      line-height: 1.6;
+    }
+
+    .ba-before {
+      background: #f5f5f5;
+      border-left: 3px solid #9e9e9e;
+    }
+
+    .ba-before .ba-t {
+      color: #555;
+      font-weight: 700;
+      margin-bottom: 3px;
+      font-size: 0.68rem;
+    }
+
+    .ba-after {
+      background: #e8f5e9;
+      border-left: 3px solid #43a047;
+    }
+
+    .ba-after .ba-t {
+      color: #2e7d32;
+      font-weight: 700;
+      margin-bottom: 3px;
+      font-size: 0.68rem;
+    }
+
+    .preface-close {
+      font-size: 0.78rem;
+      line-height: 1.8;
+      color: #5c3d1a;
+      font-weight: 600;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed #dcc8a0;
+    }
+
+    .divider {
+      text-align: center;
+      padding: 9px 0 5px;
+      font-size: 0.68rem;
+      color: #999;
+      letter-spacing: 2px;
+      background: #fafafa;
+      border-bottom: 1px solid #eee;
+    }
+
+    .section {
+      padding: 18px 26px;
+      border-bottom: 1px solid #ede5d8;
+    }
+
+    .sec-num-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .sec-bubble {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      flex-shrink: 0;
+      color: white;
+    }
+
+    .sb-1 {
+      background: #c0392b;
+    }
+
+    .sb-2 {
+      background: #27ae60;
+    }
+
+    .sb-3 {
+      background: #2471a3;
+    }
+
+    .sec-title {
+      font-size: 0.95rem;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .st-1 {
+      color: #922b21;
+    }
+
+    .st-2 {
+      color: #1e8449;
+    }
+
+    .st-3 {
+      color: #1a5276;
+    }
+
+    .plain {
+      font-size: 0.82rem;
+      line-height: 2;
+      color: #3a2a1a;
+      margin-bottom: 10px;
+    }
+
+    .plain b {
+      color: #7b2d00;
+    }
+
+    .analogy {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 10px 0;
+      font-size: 0.78rem;
+    }
+
+    .ana-side {
+      padding: 12px 14px;
+      line-height: 1.75;
+    }
+
+    .ana-old {
+      background: #fdf0ee;
+      border-right: 1px solid #ddd;
+    }
+
+    .ana-new {
+      background: #f0faf3;
+    }
+
+    .ana-label {
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 5px;
+    }
+
+    .ana-old .ana-label {
+      color: #c0392b;
+    }
+
+    .ana-new .ana-label {
+      color: #1e8449;
+    }
+
+    .ana-old p {
+      color: #7b2d00;
+    }
+
+    .ana-new p {
+      color: #145a32;
+    }
+
+    .promise-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin: 10px 0;
+    }
+
+    .promise-item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      background: #fff8f2;
+      border-left: 4px solid #c8923a;
+      border-radius: 0 8px 8px 0;
+      padding: 9px 12px;
+      font-size: 0.8rem;
+      line-height: 1.75;
+      color: #3a2208;
+    }
+
+    .pi-icon {
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .promise-item b {
+      color: #7b4000;
+    }
+
+    .addr-purpose {
+      background: #f0f7ff;
+      border: 1px solid #b3d4f5;
+      border-radius: 8px;
+      padding: 8px 11px;
+      margin-top: 7px;
+      font-size: 0.75rem;
+      line-height: 1.75;
+      color: #1a3a5c;
+    }
+
+    .addr-purpose b {
+      color: #0d47a1;
+    }
+
+    .simple-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 10px 0;
+      font-size: 0.78rem;
+    }
+
+    .simple-table th {
+      background: #27ae60;
+      color: white;
+      padding: 8px 10px;
+      text-align: left;
+      font-weight: 700;
+      font-size: 0.73rem;
+    }
+
+    .simple-table td {
+      padding: 8px 10px;
+      border-bottom: 1px solid #e8e8e8;
+      line-height: 1.6;
+      vertical-align: top;
+    }
+
+    .simple-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .simple-table tr:nth-child(even) td {
+      background: #f7fdf9;
+    }
+
+    .role-cell {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .rc-member {
+      color: #555;
+    }
+
+    .rc-leader {
+      color: #1e8449;
+    }
+
+    .rc-pastor {
+      color: #1a5276;
+    }
+
+    .rc-admin {
+      color: #7d3c98;
+    }
+
+    .see-part {
+      color: #d35400;
+    }
+
+    .see-no {
+      color: #bbb;
+    }
+
+    .see-apply {
+      color: #1a5276;
+    }
+
+    .highlight-card {
+      background: linear-gradient(135deg, #fffbea 0%, #fff3cd 100%);
+      border: 2px solid #f0c040;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0;
+    }
+
+    .hc-label {
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      color: #b7770d;
+      margin-bottom: 6px;
+    }
+
+    .hc-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: #7b4f00;
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    .hc-compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .hc-box {
+      border-radius: 8px;
+      padding: 9px 11px;
+      font-size: 0.76rem;
+      line-height: 1.75;
+    }
+
+    .hc-before {
+      background: #fdecea;
+      border-left: 3px solid #e57373;
+    }
+
+    .hc-before .hb-t {
+      color: #c0392b;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .hc-after {
+      background: #e8f8e8;
+      border-left: 3px solid #66bb6a;
+    }
+
+    .hc-after .hb-t {
+      color: #1e8449;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .hc-before p {
+      color: #7b1a1a;
+    }
+
+    .hc-after p {
+      color: #145a32;
+    }
+
+    .qr-visual {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: white;
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin-top: 8px;
+      font-size: 0.75rem;
+      color: #3a2a1a;
+      border: 1px solid #e0d0a0;
+    }
+
+    .qr-icon {
+      font-size: 1.8rem;
+      flex-shrink: 0;
+    }
+
+    .qr-text b {
+      color: #7b4f00;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .benefit-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin: 10px 0;
+    }
+
+    .ben-item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 0.8rem;
+      line-height: 1.75;
+      color: #1a2a3a;
+    }
+
+    .ben-icon {
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .ben-item b {
+      color: #1a5276;
+    }
+
+    .conclusion {
+      padding: 18px 26px;
+      background: linear-gradient(135deg, #fdf8f0 0%, #fff9f0 100%);
+      border-top: 2px solid #e8d0a0;
+    }
+
+    .conclusion-label {
+      font-size: 0.63rem;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      color: #a0692a;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .conclusion p {
+      font-size: 0.83rem;
+      line-height: 2;
+      color: #3d2910;
+      margin-bottom: 10px;
+    }
+
+    .conclusion p:last-child {
+      margin-bottom: 0;
+    }
+
+    .conclusion b {
+      color: #7b3f00;
+    }
+
+    .doc-footer {
+      background: #7b4f2e;
+      padding: 14px 26px;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 0.75rem;
+      line-height: 1.8;
+    }
+
+    .doc-footer b {
+      color: #ffe5c0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="doc">
+
+    <div class="doc-header">
+      <div class="church-name">桃園恩寵靈糧堂</div>
+      <h1>「恩寵服務小幫手」<br>給大家的說明</h1>
+      <div class="sub">用心建置，為了讓牧養更貼近每一個人</div>
+    </div>
+
+    <div class="preface">
+      <div class="preface-label">前言</div>
+      <div class="preface-greeting">親愛的屬靈領袖，大家好！</div>
+      <div class="voluntary-box">
+        <div class="vb-title">📋 關於加入——完全自願，沒有強迫</div>
+        在完成「個人註冊」之前，系統都會提供完整的隱私權政策說明，請大家詳閱後再決定是否加入。加入完全採自願，沒有任何強迫。沒有加入的弟兄姊妹，一樣可以享有教會所有的服事與關懷——透過教會網站、週報，或請小組長、行政同工協助，完全沒有問題。
+      </div>
+      <div class="example-box">
+        <div class="ex-label">📖 加入後的實際改變 ── 以「生活關懷 × Family Time」為例</div>
+        <div class="before-after">
+          <div class="ba-box ba-before">
+            <div class="ba-t">⏮ 過去（Google 表單）</div>
+            弟兄姊妹填完 Family Time 後，看不到自己歷次填寫的內容；各層領袖也無法即時掌握每位成員的代禱事項與生活狀況。
+          </div>
+          <div class="ba-box ba-after">
+            <div class="ba-t">✅ 現在（恩寵服務小幫手）</div>
+            填寫者可隨時回顧自己每週所填的事項；屬靈領袖也能在第一時間看到需要關懷的代禱事項，讓牧養真正做到及時與貼近。
+          </div>
+        </div>
+      </div>
+      <div class="preface-close">
+        期盼各位領袖一同推動，讓弟兄姊妹完成「個人註冊」，使恩寵服務小幫手成為我們牧養工作的得力夥伴。以下幾個常見問題，也一併整理給大家參考。
+      </div>
+    </div>
+
+    <div class="divider">── 常見問題說明 ──</div>
+
+    <div class="section">
+      <div class="sec-num-row">
+        <div class="sec-bubble sb-1">一</div>
+        <div class="sec-title st-1">個人資料安不安全？請放心，比以前更安全</div>
+      </div>
+      <p class="plain">有些弟兄姊妹問：「填了身分證和地址，會不會被看到？」</p>
+      <p class="plain">我們直接說清楚：</p>
+      <div class="analogy">
+        <div class="ana-side ana-old">
+          <div class="ana-label">❌ 以前用 Google 表單</div>
+          <p>就像把名冊貼在公告欄——只要有那個連結，任何人點進去都看得到大家的資料。</p>
+        </div>
+        <div class="ana-side ana-new">
+          <div class="ana-label">✅ 現在用牧養雲</div>
+          <p>就像名冊鎖在教會辦公室的保險箱——要進去，必須先用自己的 LINE 帳號開門，沒有帳號就進不去。我們沒有選擇一般的 Google 表單，而是採用 Google Firebase
+            企業級雲端平台來建置系統，讓你的個人資料得到更嚴格的保護。</p>
+        </div>
+      </div>
+      <div class="promise-list">
+        <div class="promise-item">
+          <span class="pi-icon">🪪</span>
+          <span><b>身分證字號——沒有人看得到。</b>它只用在兩件事：一是分辨同名同姓的弟兄姊妹（教會人多了，真的會有兩個「陳志明」）；二是以後奉獻收據的身份核對。不會顯示在任何名單上，連小組長都看不到。</span>
+        </div>
+        <div class="promise-item" style="flex-direction: column; gap: 0;">
+          <div style="display:flex; gap:10px; align-items:flex-start;">
+            <span class="pi-icon">🏠</span>
+            <span><b>地址——就算是您的小組長也只看得到一半。</b>系統會自動遮住門牌號，只顯示「住在哪個縣市哪個區」。若需要完整地址（如家訪探訪），必須透過管理同工或師母申請，且每次查閱都會留下紀錄。</span>
+          </div>
+          <div class="addr-purpose">
+            💙 <b>為什麼要知道住在哪個區？</b><br>
+            在牧養關懷上，領袖們可以透過地區的掌握，互相連結、互相支援——當弟兄姊妹有需要的時候，住在附近的領袖能夠第一時間提供最即時的協助。地區資訊，是讓關懷網絡運作起來的重要基礎。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="sec-num-row">
+        <div class="sec-bubble sb-2">二</div>
+        <div class="sec-title st-2">哪個層級的人，可以看到什麼？</div>
+      </div>
+      <p class="plain">這張表說明清楚，大家可以放心：</p>
+      <table class="simple-table">
+        <tr>
+          <th>身份</th>
+          <th>地址看得到多少？</th>
+          <th>身分證看得到嗎？</th>
+        </tr>
+        <tr>
+          <td class="role-cell rc-member">一般弟兄姊妹</td>
+          <td class="see-no">完全看不到別人的</td>
+          <td class="see-no">完全看不到</td>
+        </tr>
+        <tr>
+          <td class="role-cell rc-leader">小組長 ／ 區長</td>
+          <td class="see-part">只看到縣市＋區<br><span style="font-size:0.68rem;color:#999">（門牌號自動遮住）</span></td>
+          <td class="see-no">看不到</td>
+        </tr>
+        <tr>
+          <td class="role-cell rc-pastor">區牧 ／ 牧師</td>
+          <td class="see-part">同上，門牌號仍遮住</td>
+          <td class="see-no">看不到</td>
+        </tr>
+        <tr>
+          <td class="role-cell rc-admin">管理同工<br>牧師師母</td>
+          <td class="see-apply">有需要時才申請<br><span style="font-size:0.68rem;color:#888">（家訪探訪，並留存紀錄）</span></td>
+          <td class="see-apply">有需要時才申請<br><span style="font-size:0.68rem;color:#888">（核銷或奉獻憑據）</span></td>
+        </tr>
+      </table>
+      <p class="plain" style="color:#666;font-size:0.75rem;">＊ 這些限制是由系統程式強制執行的，不是靠大家自律——就算想越權查詢，技術上也做不到。</p>
+    </div>
+
+    <div class="section" style="border-bottom: none;">
+      <div class="sec-num-row">
+        <div class="sec-bubble sb-3">三</div>
+        <div class="sec-title st-3">這個小幫手，到底是做什麼用的？</div>
+      </div>
+      <p class="plain">簡單說，它是教會給每位弟兄姊妹的<b>「一個入口、所有服務」</b>：</p>
+      <div class="highlight-card">
+        <div class="hc-label">⭐ 最大亮點</div>
+        <div class="hc-title">完成「個人裝備」後，只需一組專屬通行碼，教會所有課程與活動，掃一下就進場！</div>
+        <div class="hc-compare">
+          <div class="hc-box hc-before">
+            <div class="hb-t">⏮ 以往的做法</div>
+            <p>每一個課程、每一個活動，都要拿到一個不同的 QR Code，或是在現場拿紙簽名，既麻煩又容易忘記帶。</p>
+          </div>
+          <div class="hc-box hc-after">
+            <div class="hb-t">✅ 完成個人裝備後</div>
+            <p>只有「一組專屬通行碼」，不管是主日聚會、小組點名、特會活動、各式課程，同一組碼掃一下就完成，再也不需要每次另外拿票。</p>
+          </div>
+        </div>
+        <div class="qr-visual">
+          <div class="qr-icon">📱</div>
+          <div class="qr-text">
+            <b>就像悠遊卡一樣——一張卡，走遍所有路線</b>
+            完成「個人裝備」，您的 LINE 就是您在恩寵教會的專屬通行證，一次設定，終身使用。
+          </div>
+        </div>
+      </div>
+      <div class="benefit-list">
+        <div class="ben-item"><span class="ben-icon">📋</span><span><b>課程活動報名</b>——不用再問人，打開 LINE
+            就能看到開放中的課程，直接報名、所有的課程都可以透過專屬的 QR Code 直接入場。</span></div>
+        <div class="ben-item"><span class="ben-icon">✅</span><span><b>聚會出席點名</b>——手機掃一下，報到完成。自己也可以查看有沒有來聚會的紀錄。</span>
+        </div>
+        <div class="ben-item"><span class="ben-icon">🌱</span><span><b>生活關懷更即時</b>——填了 Family
+            Time，自己能看到歷次紀錄，領袖也能第一時間看到代禱事項，不會再落單。</span></div>
+        <div class="ben-item"><span class="ben-icon">🔮</span><span><b>未來還有更多</b>——奉獻紀錄、見證分享、週報關懷……功能會陸續加入，越用越方便。</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="conclusion">
+      <div class="conclusion-label">結語</div>
+      <p>這套小幫手，是專門為了讓大家在教會的生活更方便而設計的。它的入口只有一個——就是您每天都在用的 <b>LINE</b>。不需要學新的 App，不需要記帳號密碼，用 LINE 就可以了。</p>
+      <p>以前我們請弟兄姊妹填 Family Time
+        生活關懷表單，填完之後大家就看不到自己填了什麼，領袖也要等人整理才能看到代禱事項。現在只要完成「個人裝備」，弟兄姊妹能隨時回顧自己填寫的內容，領袖也能即時看到需要關懷的事項——<b>不用等，不用問，更不會遺漏任何一個人。</b>
+      </p>
+    </div>
+
+    <div class="doc-footer">
+      有任何問題，歡迎問您的小組長或行政同工，我們很樂意說明。<br>
+      <b>恩寵服務小幫手，是我們為您準備的，請放心使用。</b>
+    </div>
+
+  </div>
+</body>
+
+</html>
